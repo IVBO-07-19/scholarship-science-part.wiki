@@ -71,7 +71,7 @@ urls.py
 ```
 urlpatterns = [
     ...
-    path('test/', views.showGrants),
+    path('science/upload/', views.add_file),
 ]
 ```
 
