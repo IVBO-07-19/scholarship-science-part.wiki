@@ -7,4 +7,5 @@ Here is UML diagram for database of science part.
 Also read about:
 
 [Our UML diagram](https://github.com/IVBO-07-19/scholarship-science-part/wiki/UML-diagram-for-science-part)
+
 [And how to store custom images in a database](https://github.com/IVBO-07-19/scholarship-science-part/wiki/Storing-custom-images-in-a-database)
