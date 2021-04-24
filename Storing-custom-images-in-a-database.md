@@ -66,6 +66,8 @@ FILES_DIR = '/documents/'
 
 ### Добавлены паттерны (на всякий случай пропишу)
 
+urls.py
+
 ```
 urlpatterns = [
     ...
