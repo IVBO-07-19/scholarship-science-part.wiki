@@ -73,4 +73,4 @@ urlpatterns = [
 ]
 ```
 
-![https://i.pinimg.com/originals/3f/66/64/3f666478b6e9733100b7adf12a0737d3.jpg](Wow)
+![Wow!](https://i.pinimg.com/originals/3f/66/64/3f666478b6e9733100b7adf12a0737d3.jpg)
